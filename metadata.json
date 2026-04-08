@@ -1,0 +1,7 @@
+{
+  "name": "Gen-z Exam Pro",
+  "description": "The ultimate exam preparation platform for the Gen-Z generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
